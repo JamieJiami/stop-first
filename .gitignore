@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env*
+!.env.example
+References/
+*.local
+*.local.*
+先停一停.html
+.DS_Store
+Thumbs.db
+

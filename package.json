@@ -1,0 +1,22 @@
+{
+  "name": "stop-first",
+  "type": "module",
+  "scripts": {
+    "start": "node server/start.mjs",
+    "test": "node --test server/*.test.mjs",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node standalone.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@material-symbols/svg-400": "^0.51.0",
+    "@material/web": "^2.5.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "opencc-js": "^1.4.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
